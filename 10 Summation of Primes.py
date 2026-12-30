@@ -1,3 +1,5 @@
+# find the sum of primes below 2,000,000
+
 a = 0
 l = []
 for i in range(2 , 2000001):
