@@ -10,6 +10,7 @@ for i in range(1,1000):
     for j in range(1,1000):
         c = math.sqrt((i**2 + j**2))
         if i+j+c == 1000:
+            print(i,j,c)
             print(i**2,j**2,c**2)
             print(i*j*c)
             a=True
